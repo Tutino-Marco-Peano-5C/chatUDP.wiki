@@ -1,5 +1,6 @@
 Benvenuto nella Wiki della ChatUDP!
 
+La ChatUDP consente di mettere in connessione e scambiare messaggi tra un [Client ed un  Server](https://github.com/Tutino-Marco-Peano-5C/chatUDP/wiki/CHAT-UDP)
 ###  Concetto della chat UDP
 
 I concetti principali che vengono introdotti nella realizzazione della chat UDP sono:
