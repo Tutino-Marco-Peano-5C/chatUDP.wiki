@@ -25,4 +25,3 @@ Le differenze sono nell'utilizzo di una struttura dati per memorizzare i client 
 
 _NOTA_ La struttura dati usata per tale scopo e' la HashMap per la semplicita' e velocita' della ricerca.
 
-[PROF](https://github.com/Lorenzo-Bafunno-Peano-5C/chatUDP)
